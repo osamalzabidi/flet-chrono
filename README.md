@@ -1,4 +1,4 @@
-# Flet Timer v2.0.0
+# Flet Chrono v2.0.0
 
 `flet-chrono` is a small toolkit for anything time-related in Python and Flet:
 
